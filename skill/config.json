@@ -1,0 +1,28 @@
+{
+  "defaultTarget": "github",
+  "proxyCandidates": [
+    "http://127.0.0.1:7897",
+    "http://127.0.0.1:7890",
+    "http://127.0.0.1:10809"
+  ],
+  "launcher": "auto",
+  "launcherCandidates": [
+    "%LOCALAPPDATA%\\Programs\\clash-verge\\Clash Verge.exe",
+    "%LOCALAPPDATA%\\Programs\\clash-verge\\clash-verge.exe",
+    "%ProgramFiles%\\Clash Verge\\Clash Verge.exe",
+    "%ProgramFiles(x86)%\\Clash Verge\\Clash Verge.exe"
+  ],
+  "startWaitMs": 30000,
+  "slowMs": 1800,
+  "directTimeoutMs": 3500,
+  "proxyTimeoutMs": 4500,
+  "tcpTimeoutMs": 600,
+  "targets": {
+    "github": "https://github.com/",
+    "codeload": "https://codeload.github.com/",
+    "npm": "https://registry.npmjs.org/",
+    "npmmirror": "https://registry.npmmirror.com/",
+    "pypi": "https://pypi.org/simple/",
+    "huggingface": "https://huggingface.co/"
+  }
+}

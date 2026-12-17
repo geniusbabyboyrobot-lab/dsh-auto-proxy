@@ -1,0 +1,4 @@
+- insert:
+    - id: dsh-auto-proxy
+      name: dsh-auto-proxy
+      config: {}

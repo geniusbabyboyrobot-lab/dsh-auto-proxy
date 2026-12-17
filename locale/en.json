@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Auto proxy",
+    "description": "Registers the auto-proxy skill: test the direct route, start local Clash Verge when needed, verify the proxy, and apply HTTP(S)_PROXY to the current command only.",
+    "detail": "docs/DETAIL.md"
+  }
+}
