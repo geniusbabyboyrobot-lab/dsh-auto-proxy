@@ -1,7 +1,7 @@
 {
   "name": "dsh-auto-proxy",
-  "version": "0.1.0",
-  "description": "Registers an auto-proxy skill that tests direct connectivity, starts a local Clash Verge proxy when needed, and applies proxy environment variables only to the command that needs them.",
+  "version": "0.1.1",
+  "description": "Registers an auto-proxy skill that tests direct connectivity, starts a local Clash Verge proxy when needed, and applies proxy environment variables only to the command that needs them. 注册 auto-proxy 技能：先探测直连，必要时启动本机 Clash Verge 并校验代理可用，再仅对当前命令注入代理环境变量。",
   "license": "MIT",
   "type": "module",
   "main": "./index.js",
@@ -16,6 +16,7 @@
     "skill",
     "locale",
     "docs/DETAIL.md",
+    "docs/DETAIL.zh.md",
     "icon.svg",
     "README.md",
     "LICENSE"
@@ -37,7 +38,8 @@
     "url": "https://github.com/geniusbabyboyrobot-lab/dsh-auto-proxy/issues"
   },
   "engines": {
-    "node": ">=18"
+    "node": ">=18",
+    "dsh": "^0.3.0-rc.3"
   },
   "scripts": {
     "check": "node --check index.js && node --check skill/proxy-guard.mjs && node summary-check.mjs"

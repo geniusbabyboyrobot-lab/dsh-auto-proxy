@@ -1,7 +1,7 @@
 {
   "meta": {
-    "title": "Auto proxy",
-    "description": "注册 auto-proxy 技能：先探测直连，必要时启动本机 Clash Verge 并校验代理可用，再仅对当前命令注入 HTTP(S)_PROXY。",
-    "detail": "docs/DETAIL.md"
+    "title": "自动代理（Auto proxy）",
+    "description": "注册 auto-proxy 技能：先以 3.5 秒超时探测直连，必要时启动本机 Clash Verge 并做真实 HTTPS 校验，再仅为当前命令注入 HTTP(S)_PROXY，不改系统代理或用户环境变量。",
+    "detail": "docs/DETAIL.zh.md"
   }
 }
